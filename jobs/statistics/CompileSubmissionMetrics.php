@@ -22,6 +22,8 @@ use PKP\jobs\BaseJob;
 
 class CompileSubmissionMetrics extends BaseJob
 {
+    public int $timeout = 600;
+
     /**
      * The load ID = usage stats log file name
      */
